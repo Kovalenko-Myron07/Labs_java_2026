@@ -1,0 +1,33 @@
+дек. 18, 2026 8:19:33 PM CipherI18nApp reloadMessages
+INFO: Активовано локаль: uk
+дек. 18, 2026 8:19:33 PM CipherI18nApp main
+INFO: Старт консольного додатку (INFO — запишеться лише у файл).
+дек. 18, 2026 8:19:35 PM CipherI18nApp runMenuLoop
+INFO: Штатне завершення сеансу користувачем.
+дек. 18, 2026 8:19:38 PM CipherI18nApp reloadMessages
+INFO: Активовано локаль: uk
+дек. 18, 2026 8:19:38 PM CipherI18nApp main
+INFO: Старт консольного додатку (INFO — запишеться лише у файл).
+дек. 18, 2026 8:20:12 PM CipherI18nApp executeXorTransform
+INFO: Запуск операції 'encode' для файлу: text.txt
+дек. 18, 2026 8:20:12 PM CipherI18nApp executeXorTransform
+INFO: Успішно оброблено 364 байт -> koded.txt
+дек. 18, 2026 8:20:36 PM CipherI18nApp executeXorTransform
+INFO: Запуск операції 'decode' для файлу: 2
+дек. 18, 2026 8:20:36 PM CipherI18nApp executeXorTransform
+SEVERE: Помилка обробки файлу: 2
+java.io.FileNotFoundException: 2 (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(Unknown Source)
+	at java.base/java.io.FileInputStream.<init>(Unknown Source)
+	at java.base/java.io.FileInputStream.<init>(Unknown Source)
+	at CipherI18nApp.executeXorTransform(CipherI18nApp.java:127)
+	at CipherI18nApp.runMenuLoop(CipherI18nApp.java:74)
+	at CipherI18nApp.main(CipherI18nApp.java:37)
+
+дек. 18, 2026 8:20:59 PM CipherI18nApp executeXorTransform
+INFO: Запуск операції 'decode' для файлу: koded.txt
+дек. 18, 2026 8:20:59 PM CipherI18nApp executeXorTransform
+INFO: Успішно оброблено 364 байт -> dekoded.txt
+дек. 18, 2026 8:21:09 PM CipherI18nApp reloadMessages
+INFO: Активовано локаль: en
